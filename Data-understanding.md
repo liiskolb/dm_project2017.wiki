@@ -20,7 +20,7 @@
     
     Our data includes 1 year sales data of COOP Tartu shops (the full list of shops in this retail chain is given below). This data contains all the common fields pertaining to check data. The most relevant of those are: client ID, product name, broader category of a product, date and time of a transaction as well as whether product was on sale or not), the amount of items purchased. This information is sufficient to meet our data mining goals.
 
-![](https://github.com/liiskolb/dm_project2017/blob/master/shops.png)
+    <img src="https://github.com/liiskolb/dm_project2017/blob/master/shops.png" width="40%">
    
 * **Exploring data**
 
