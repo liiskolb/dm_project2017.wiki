@@ -21,5 +21,7 @@
 * **Exploring data**
 
 * **Verifying data quality**
+    
+    The rows with missing data will be excluded. The products that do not have a corresponding field in the product description data will be either removed or the description will be filled manually. The data contains only complete purchases. This means that the rows with incorrect entries by the salesperson are excluded already in the database query. In case of problems with data obtained from 1 year, we will narrow time the period so that we would have sufficient amount of complete data. 
 
 
