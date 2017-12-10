@@ -1,6 +1,5 @@
-# Project plan
+# Project plan (25h per person)
 
-**Project plan:** (25h per person)
 1. Gathering the data (Enn - 2h)
 2. Cleaning the data and describing features (20h)
 3. Implementing collaborative filtering (includes reading relevant literature about the method) (10h)
